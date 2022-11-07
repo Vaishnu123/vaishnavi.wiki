@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment-->
 
-echanism/working Principle Identified | Links
+Mechanism/working Principle Identified | Links
 -- | --
 1 | Arduino Uno | Arduino uno is used to read inputs light sensor activating motor and microcontroller | https://nevonprojects.com/motion-controlled-pick-place-obstacle-avoider-robotic-vehicle/
 2 | l298 Motor Driver | This device controls speed and direction of dc motors | https://www.instructables.com/Pick-and-Place-Robotic-Arm/
