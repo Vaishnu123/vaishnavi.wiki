@@ -1,8 +1,5 @@
 
 
-***
-> 
-![image](https://user-images.githubusercontent.com/116123224/198866281-29e68838-86d1-4774-84e9-4a8339e40b11.png)
 ![184523777-dffb98ce-bd8f-4b66-afe0-218b1bdb08c3](https://user-images.githubusercontent.com/116123224/198866291-1cf46420-f59d-49d0-8d97-b51379e36068.png)
 ![184523777-dffb98ce-bd8f-4b66-afe0-218b1bdb08c3](https://user-images.githubusercontent.com/116123224/198866300-8da55096-bfc6-480c-85e8-216918fe9b71.png)
 ![image](https://user-images.githubusercontent.com/116123224/198866683-c2ebefcc-a6fa-44d7-851d-456c7fa67c69.png)
